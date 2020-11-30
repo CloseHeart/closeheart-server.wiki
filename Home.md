@@ -1,1 +1,1 @@
-Welcome to the closeheart-server wiki!
+Closeheart Project by Closeheart Team, Dept. of Software, Gachon Univ.
