@@ -1,0 +1,36 @@
+# Client / Server Communiation Document
+Closeheart Project에서 클라이언트와 서버 간 통신을 정리한 문서입니다.
+
+## 통신 데이터 형태
+JSON 형태로 주고받으며, 코드는 code에 담습니다.
+
+예시: 
+```json
+{"code":200, "msg":"Register Success"}
+{"code":200, "token":"TOKEN"}
+{"code":500, "msg":"Server Error"}
+```
+
+## requestCode
+로그인 이후의 Client의 모든 request는 token이 동반되어야 합니다.
+
+예시 : ```{"code":300, "token":"TOKEN"}```
+
+ - requestCode 100 : Client의 로그인 요청
+ - requestCode 101 : Client의 회원가입시 아이디 중복 체크 요청
+ - requestCode 102 : Client의 회원가입시 이메일 중복 체크 요청
+ - requestCode 103 : Client의 회원가입시 닉네임 중복 체크 요청
+ - requestCode 104 : Client의 회원가입 요청
+ - requestCode 210 : Client의 채팅방 입장
+ - requestCode 211 : Client의 채팅 메시지 전송
+ - requestCode 212 : Client의 채팅방 나가기 요청
+ - requestCode 213 : Client의 파일 전송 요청
+ - requestCode 300 : Client가 Friend 서버 접속 후 본인 정보 요청
+ - requestCode 301 : Client의 로그아웃 요청 / Server의 로그아웃 성공 (Server의 Response Code도 301로 보내야 함)
+ 
+## responseCode
+ - responseCode 200 : 정상적으로 작업이 수행됨
+ - responseCode 301 : Client의 로그아웃 요청이 정상 수행됨
+ - responseCode 400 : 유효하지 않은 작업
+ - responseCode 403 : Client가 수행할 수 없는 작업
+ - responseCode 500 : 서버 에러로 인한 요청 수행 실패
