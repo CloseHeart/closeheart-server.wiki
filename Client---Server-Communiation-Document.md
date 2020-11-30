@@ -27,6 +27,7 @@ JSON 형태로 주고받으며, 코드는 code에 담습니다.
  - requestCode 213 : Client의 파일 전송 요청
  - requestCode 300 : Client가 Friend 서버 접속 후 본인 정보 요청
  - requestCode 301 : Client의 로그아웃 요청 / Server의 로그아웃 성공 (Server의 Response Code도 301로 보내야 함)
+ - requestCode 302 : Client의 친구 요청
  
 ## responseCode
  - responseCode 200 : 정상적으로 작업이 수행됨
