@@ -33,5 +33,6 @@ JSON 형태로 주고받으며, 코드는 code에 담습니다.
  - responseCode 200 : 정상적으로 작업이 수행됨
  - responseCode 301 : Client의 로그아웃 요청이 정상 수행됨
  - responseCode 400 : 유효하지 않은 작업
+ - responseCode 401 : 이미 중복된 데이터 등의 이유로 SQL문 실행 실패
  - responseCode 403 : Client가 수행할 수 없는 작업
  - responseCode 500 : 서버 에러로 인한 요청 수행 실패
