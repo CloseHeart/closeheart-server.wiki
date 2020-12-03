@@ -1,4 +1,3 @@
-# Client / Server Communiation Document
 Closeheart Project에서 클라이언트와 서버 간 통신을 정리한 문서입니다.
 
 ## 통신 데이터 형태
