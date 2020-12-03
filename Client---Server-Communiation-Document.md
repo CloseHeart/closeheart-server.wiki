@@ -30,6 +30,11 @@ JSON 형태로 주고받으며, 코드는 code에 담습니다.
  - requestCode 302 : Client의 친구 요청
  
 ## responseCode
+어떤 요청인지 나타내려면 다음의 예시와 같이 msg에 해당 작업명을 담습니다.
+```json
+{"code":200, "msg":"friendrequest"}
+```
+
  - responseCode 200 : 정상적으로 작업이 수행됨
  - responseCode 301 : Client의 로그아웃 요청이 정상 수행됨
  - responseCode 400 : 유효하지 않은 작업
