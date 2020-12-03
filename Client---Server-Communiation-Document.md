@@ -21,6 +21,7 @@ JSON 형태로 주고받으며, 코드는 code에 담습니다.
  - requestCode 102 : Client의 회원가입시 이메일 중복 체크 요청
  - requestCode 103 : Client의 회원가입시 닉네임 중복 체크 요청
  - requestCode 104 : Client의 회원가입 요청
+ - requestCode 105 : Client의 비밀번호 재설정 요청
  - requestCode 210 : Client의 채팅방 입장
  - requestCode 211 : Client의 채팅 메시지 전송
  - requestCode 212 : Client의 채팅방 나가기 요청
