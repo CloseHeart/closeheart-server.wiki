@@ -29,6 +29,7 @@ JSON 형태로 주고받으며, 코드는 code에 담습니다.
  - requestCode 301 : Client의 로그아웃 요청 / Server의 로그아웃 성공 (Server의 Response Code도 301로 보내야 함)
  - requestCode 302 : Client의 친구 요청
  - requestCode 303 : Client의 하단 Label에 들어갈 데이터 요청 (현재 : COVID-19 API Data를 이용한 추가 확진자 수 및 총 확진자 수)
+ - requestCode 304 : Client의 친구 목록 새로고침 요청
  
 ## responseCode
 어떤 요청인지 나타내려면 다음의 예시와 같이 msg에 해당 작업명을 담습니다.
