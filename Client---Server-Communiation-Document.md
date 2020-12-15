@@ -34,9 +34,15 @@ JSON 형태로 주고받으며, 코드는 code에 담습니다.
  - requestCode 306 : Client의 개인 정보 변경 요청
  - requestCode 307 : Client의 상태메시지 변경 요청
  - requestCode 308 : Client의 친구 삭제 요청
- - requestCode 309 : Client의 채팅 접속 요청
+ - requestCode 309 : Client의 채팅 초대 요청
+ - requestCode 310 : Client의 채팅 초대 수락 / 거부
+ - requestCode 311 : Client의 유저 정보 요청
+ - requestCode 312 : Client의 회원 탈퇴 요청
+ - requestCode 313 : Client의 채팅 접속 요청
  
 ## responseCode
+
+### 일반
 어떤 요청인지 나타내려면 다음의 예시와 같이 msg에 해당 작업명을 담습니다.
 ```json
 {"code":200, "msg":"friendrequest"}
@@ -49,3 +55,29 @@ JSON 형태로 주고받으며, 코드는 code에 담습니다.
  - responseCode 402 : 본인에게 요청 불가능한 작업 (본인 ID 등으로 요청을 보냈을 경우 등)
  - responseCode 403 : Client가 수행할 수 없는 작업
  - responseCode 500 : 서버 에러로 인한 요청 수행 실패
+
+### Friend Client
+ - 'Token Not Valid!' : 토큰 검증 실패
+ - 'friendrequest' : 친구 요청 결과
+ - 'covid19' : COVID-19 데이터 요청 결과
+ - 'friendrefresh' : 친구 새로고침 요청 결과
+ - 'friendreceive' : 새 친구 요청 수신
+ - 'infochange' : 정보 변경 요청 결과
+ - 'setMsg' : 상태메시지 변경 요청 결과
+ - 'friendremove' : 친구 삭제 요청 결과
+ - 'sendchatinvite' : 채팅 초대 요청 결과
+ - 'chatinviteresult' : 채팅 초대 응답 수신 
+ - 'receivechatinvite' : 채팅 초대 수신
+ - 'enterchat' : 채팅방 접속 요청 결과
+ - 'userinforesponse' : 사용자 검색 결과 요청 결과
+ - 'removeid' : 계정 삭제 요청 결과
+
+### Chat Client
+Chat Server는 Type으로 구분합니다.
+```json
+{"type":"join"}
+```
+
+ - 유저 입장 : type 'join'
+ - 유저 퇴장 : type 'exit'
+ - 메시지 : type 'message'
