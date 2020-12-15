@@ -13,6 +13,8 @@ JSON 형태로 주고받으며, 코드는 code에 담습니다.
 ## requestCode
 로그인 이후의 Client의 모든 request는 token이 동반되어야 합니다.
 
+토큰이 만료 (6시간) 시간을 지났거나, 유효하지 않은 값일 경우 서버가 체크하고 해당 소켓 접속을 해제합니다.
+
 예시 : ```{"code":300, "token":"TOKEN"}```
 
  - requestCode 100 : Client의 로그인 요청
