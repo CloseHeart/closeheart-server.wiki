@@ -42,12 +42,12 @@ JSON 형태로 주고받으며, 코드는 code에 담습니다.
  
 ## responseCode
 
-### 일반
 어떤 요청인지 나타내려면 다음의 예시와 같이 msg에 해당 작업명을 담습니다.
 ```json
 {"code":200, "msg":"friendrequest"}
 ```
 
+### 결과 코드
  - responseCode 200 : 정상적으로 작업이 수행됨
  - responseCode 301 : Client의 로그아웃 요청이 정상 수행됨
  - responseCode 400 : 유효하지 않은 작업
@@ -56,7 +56,7 @@ JSON 형태로 주고받으며, 코드는 code에 담습니다.
  - responseCode 403 : Client가 수행할 수 없는 작업
  - responseCode 500 : 서버 에러로 인한 요청 수행 실패
 
-### Friend Client
+### Friend Client의 요청 결과에 대한 응답값
  - 'Token Not Valid!' : 토큰 검증 실패
  - 'friendrequest' : 친구 요청 결과
  - 'covid19' : COVID-19 데이터 요청 결과
@@ -72,7 +72,7 @@ JSON 형태로 주고받으며, 코드는 code에 담습니다.
  - 'userinforesponse' : 사용자 검색 결과 요청 결과
  - 'removeid' : 계정 삭제 요청 결과
 
-### Chat Client
+### Chat Client의 요청 결과에 대한 응답값
 Chat Server는 Type으로 구분합니다.
 ```json
 {"type":"join"}
